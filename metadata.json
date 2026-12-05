@@ -1,0 +1,6 @@
+{
+  "name": "LogiBase",
+  "description": "Portail de téléchargement vérifié pour Minecraft Java & Bedrock, images système Windows (7, 8.0, 8.1, 10, 11) et suites Microsoft Office.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
